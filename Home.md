@@ -4,6 +4,9 @@ This project is based on [Wuppy29's excellent modding tutorials.]( www.wuppy29.c
 
 Prior to this project it has been a lot of years since the last time that I wrote any Java code, so be gentle. :)
 
+# My Recipes
+As a starting point, the following are recipes that I have put together and tested successfully on my Minecraft server. See my [trbdk3-recipes](https://github.com/timbrigham/trbdk3-recipes) project for further details.
+
 # Issues and Drawbacks
 
 > "With great power comes great responsibility" - Uncle Ben
